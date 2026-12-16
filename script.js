@@ -120,8 +120,10 @@ for (let rowIdx = 0; rowIdx < SIZE; rowIdx++) {
                 const selectedColor = colorPicker.value;
                 const rows = table.querySelectorAll("tr");
                 rows.forEach((row) => {
-                    for (let c = colIdx; c < SIZE; c += 2) {
-                        row.cells[c].style.backgroundColor = selectedColor;
+                    for (let c = 0; c < SIZE; c++) {
+                        if (c % 2 === colIdx % 2) {
+                            row.cells[c].style.backgroundColor = selectedColor;
+                        }
                     }
                 });
             });
