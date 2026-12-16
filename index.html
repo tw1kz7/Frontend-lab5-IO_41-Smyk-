@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Смик Михайло Анатолійович, ІО-41, ЛР №5, Варіант (3 / 6 / 8)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrapper">
+    <!-- Завдання 1 -->
+    <section class="task-section">
+        <h2>Форма для заповнення (Варіант 3)</h2>
+        <form id="user-form" novalidate>
+            <div class="form-row" id="row-pib">
+                <label for="pib">ПІБ (формат: Тттттт Т.Т.)</label>
+                <input type="text" id="pib" name="pib" placeholder="Смик М.А.">
+            </div>
+
+            <div class="form-row" id="row-phone">
+                <label for="phone">Телефон (формат: (ЧЧЧ)-ЧЧЧ-ЧЧ-ЧЧ)</label>
+                <input type="text" id="phone" name="phone" placeholder="(099)-123-45-67">
+            </div>
+
+            <div class="form-row" id="row-idcard">
+                <label for="idcard">ID-card (формат: ТТ №ЧЧЧЧЧЧ)</label>
+                <input type="text" id="idcard" name="idcard" placeholder="ІО №123456">
+            </div>
+
+            <div class="form-row" id="row-faculty">
+                <label for="faculty">Факультет (формат: ТТТТ)</label>
+                <input type="text" id="faculty" name="faculty" placeholder="ФІОТ">
+            </div>
+
+            <div class="form-row" id="row-dob">
+                <label for="dob">Дата народження (формат: ЧЧ.ЧЧ.ЧЧЧЧ)</label>
+                <input type="text" id="dob" name="dob" placeholder="23.05.2007">
+            </div>
+
+            <button type="submit" id="submit-btn">Підтвердити</button>
+        </form>
+    </section>
+
+    <!-- Завдання 2 -->
+    <section class="task-section">
+        <h2>Таблиця 6×6 (Клітинка №6, дія №8)</h2>
+        <div class="palette-box">
+            <label for="color-picker">Оберіть колір з палітри:</label>
+            <input type="color" id="color-picker" value="#ff0000">
+        </div>
+        <table id="grid-table"></table>
+    </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
